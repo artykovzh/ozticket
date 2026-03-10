@@ -8,14 +8,18 @@ import {
   UnstyledButton,
   useDirection,
 } from "@mantine/core";
-import { IconChevronLeft, IconChevronRight } from "@tabler/icons-react";
+import {
+  IconChevronLeft,
+  IconChevronRight,
+  type TablerIconsProps,
+} from "@tabler/icons-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import classes from "./NavLinksGroup.module.css";
 
 interface LinksGroupProps {
-  icon: React.FC<any>;
+  icon: (props: TablerIconsProps) => React.ReactElement;
   label: string;
   link?: string;
   initiallyOpened?: boolean;

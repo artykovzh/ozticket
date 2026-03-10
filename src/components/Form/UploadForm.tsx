@@ -16,9 +16,9 @@ export const UploadForm = () => {
 
   return (
     <Dropzone
-      onDrop={(files) => console.log("accepted files", files)}
-      onReject={(files) => console.log("rejected files", files)}
-      maxSize={Math.sqrt(3 * 1024)}
+      onDrop={() => {}}
+      onReject={() => {}}
+      maxSize={5 * 1024 * 1024}
       accept={IMAGE_MIME_TYPE}
     >
       <Group

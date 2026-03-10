@@ -27,7 +27,7 @@ export const SimpleForm = () => {
       title: "Register successfully",
       children: <Text size="sm">{data.name}</Text>,
       labels: { confirm: "Confirm", cancel: "Cancel" },
-      onConfirm: () => console.log("Confirmed"),
+      onConfirm: () => {},
     });
 
   return (
